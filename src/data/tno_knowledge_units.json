@@ -1,0 +1,121 @@
+[
+  {
+    "id": "er-design",
+    "name": "Thiết kế & Đọc hiểu sơ đồ ER cơ bản",
+    "group": "Mô hình ER / EER",
+    "description": "Đọc hiểu và lựa chọn sơ đồ ER đúng từ kịch bản thực tế: thực thể, thuộc tính, bản số (1:1, 1:N, N:M), tham gia toàn phần/bộ phận, quan hệ đệ quy và quan hệ 3 ngôi.",
+    "count": 32
+  },
+  {
+    "id": "er-weak-entity",
+    "name": "Thực thể yếu (Weak Entity) & Khóa bộ phận",
+    "group": "Mô hình ER / EER",
+    "description": "Khái niệm và ký hiệu thực thể yếu (hình chữ nhật nét đôi), quan hệ nhận dạng (hình thoi nét đôi) và khóa bộ phận (gạch chân nét đứt).",
+    "count": 12
+  },
+  {
+    "id": "eer-isa",
+    "name": "Mô hình EER – Phân cấp ISA (Chuyên biệt / Tổng quát hóa)",
+    "group": "Mô hình ER / EER",
+    "description": "Kế thừa lớp cha – lớp con (ISA), phân biệt ràng buộc tách rời (disjoint) và giao thoa (overlapping).",
+    "count": 7
+  },
+  {
+    "id": "map-er-basic",
+    "name": "Ánh xạ sơ đồ ER cơ bản sang lược đồ quan hệ",
+    "group": "Chuyển đổi sang Mô hình Quan hệ",
+    "description": "Quy tắc chuyển mối quan hệ 1:1, 1:N, N:M, thuộc tính đa trị, quan hệ 3 ngôi và đệ quy sang bảng quan hệ kèm PK/FK.",
+    "count": 66
+  },
+  {
+    "id": "map-weak-entity",
+    "name": "Ánh xạ Thực thể yếu sang lược đồ quan hệ",
+    "group": "Chuyển đổi sang Mô hình Quan hệ",
+    "description": "Ánh xạ thực thể yếu và chuỗi thực thể yếu sang bảng có khóa chính ghép từ khóa thực thể chủ + khóa bộ phận và khóa ngoại.",
+    "count": 8
+  },
+  {
+    "id": "map-eer-isa",
+    "name": "Ánh xạ Mô hình EER (ISA) sang lược đồ quan hệ",
+    "group": "Chuyển đổi sang Mô hình Quan hệ",
+    "description": "Các chiến lược chuyển phân cấp ISA sang bảng quan hệ (bảng cha + bảng con dùng PK/FK, xử lý lớp con giao thoa).",
+    "count": 8
+  },
+  {
+    "id": "fd-closure",
+    "name": "Tính bao đóng của tập thuộc tính (X⁺)",
+    "group": "Phụ thuộc hàm & Khóa",
+    "description": "Thuật toán tính bao đóng X⁺ của một tập thuộc tính bất kỳ dựa trên tập phụ thuộc hàm F.",
+    "count": 47
+  },
+  {
+    "id": "fd-keys",
+    "name": "Xác định Khóa ứng viên, Khóa chính & Siêu khóa",
+    "group": "Phụ thuộc hàm & Khóa",
+    "description": "Tìm tập nguồn, tập trung gian, xác định tất cả khóa ứng viên tối tiểu và phân biệt siêu khóa với khóa ứng viên.",
+    "count": 32
+  },
+  {
+    "id": "fd-armstrong",
+    "name": "Hệ tiên đề Armstrong & Suy dẫn Phụ thuộc hàm (FD ∈ F⁺)",
+    "group": "Phụ thuộc hàm & Khóa",
+    "description": "Áp dụng luật phản xạ, tăng trưởng, bắc cầu, tách/hợp và kiểm tra Y ⊆ X⁺ để xác định phụ thuộc hàm suy dẫn từ F hoặc tương đương giữa F1, F2.",
+    "count": 31
+  },
+  {
+    "id": "fd-minimal-cover",
+    "name": "Phủ tối tiểu (Canonical Cover) & FD / Thuộc tính dư thừa",
+    "group": "Phụ thuộc hàm & Khóa",
+    "description": "Phát hiện phụ thuộc hàm dư thừa, loại thuộc tính thừa ở vế trái và tìm tập phủ tối tiểu tương đương với F.",
+    "count": 16
+  },
+  {
+    "id": "norm-identify",
+    "name": "Xác định & Kiểm tra Dạng chuẩn (1NF, 2NF, 3NF, BCNF)",
+    "group": "Chuẩn hóa & Thiết kế CSDL",
+    "description": "Kiểm tra phụ thuộc bộ phận (2NF), phụ thuộc bắc cầu (3NF), điều kiện siêu khóa (BCNF) và xác định dạng chuẩn cao nhất của lược đồ.",
+    "count": 29
+  },
+  {
+    "id": "norm-decompose",
+    "name": "Phép tách không tổn thất (Lossless Join) & Phân rã 3NF/BCNF",
+    "group": "Chuẩn hóa & Thiết kế CSDL",
+    "description": "Kiểm tra điều kiện tách không tổn thất thông tin, bảo toàn phụ thuộc hàm và thực hiện phân rã lược đồ về BCNF/3NF.",
+    "count": 10
+  },
+  {
+    "id": "ra-queries",
+    "name": "Viết & Đọc hiểu biểu thức Đại số quan hệ cho truy vấn thực tế",
+    "group": "Đại số quan hệ & Tối ưu hóa",
+    "description": "Biểu diễn câu hỏi truy vấn thực tế bằng các phép toán σ, π, ⋈, ∪, ∩, −, ÷ trên các lược đồ quan hệ.",
+    "count": 57
+  },
+  {
+    "id": "ra-operators",
+    "name": "Định nghĩa & Tính chất toán học phép toán Đại số quan hệ",
+    "group": "Đại số quan hệ & Tối ưu hóa",
+    "description": "Định nghĩa hình thức của θ-join, natural join, phép chia và tính chất giao hoán, kết hợp.",
+    "count": 2
+  },
+  {
+    "id": "ra-optimize",
+    "name": "Biến đổi tương đương & Tối ưu hóa biểu thức Đại số quan hệ",
+    "group": "Đại số quan hệ & Tối ưu hóa",
+    "description": "Các đẳng thức ngữ nghĩa, phân phối phép chọn σ qua hợp/kết nối và rút gọn biểu thức truy vấn.",
+    "count": 4
+  },
+  {
+    "id": "ra-sql-compare",
+    "name": "Đối chiếu Đại số quan hệ và SQL",
+    "group": "Đại số quan hệ & Tối ưu hóa",
+    "description": "So sánh ngữ nghĩa tập hợp (Set) trong Đại số quan hệ với phép toán tương ứng trong SQL.",
+    "count": 1
+  },
+  {
+    "id": "system-sample",
+    "name": "Câu thử nghiệm hệ thống (Chưa phân loại)",
+    "group": "Khác",
+    "description": "Câu hỏi mẫu thử nghiệm giao diện trong bộ ảnh nguồn gốc.",
+    "count": 1
+  }
+]

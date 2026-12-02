@@ -1,0 +1,642 @@
+[
+  {
+    "id": 1,
+    "code": "Chương 1",
+    "title": "Khái niệm cơ bản về các hệ cơ sở dữ liệu",
+    "shortTitle": "Khái niệm cơ bản CSDL",
+    "pdfFile": "Giáo trình.pdf",
+    "pdfUrl": "/pdfs/giao-trinh-csdl.pdf",
+    "startPage": 4,
+    "endPage": 20,
+    "summary": "Giới thiệu khái niệm Cơ sở dữ liệu (CSDL), sự cần thiết của hệ CSDL, kiến trúc tổng quát 3 mức (ngoài – quan niệm – trong), tính độc lập dữ liệu, Hệ quản trị CSDL (DBMS), người quản trị CSDL (DBA), ràng buộc dữ liệu và các mô hình truy xuất Client/Server.",
+    "sections": [
+      {
+        "id": "ch1-s1",
+        "title": "1.1 – 1.2. Cơ sở dữ liệu & Sự cần thiết của hệ CSDL",
+        "pageRange": "Trang PDF 4–6",
+        "startPage": 4,
+        "definitions": [
+          {
+            "term": "Cơ sở dữ liệu (Database – CSDL)",
+            "desc": "Một bộ sưu tập rất lớn các loại dữ liệu tác nghiệp, được lưu trữ theo một cấu trúc xác định, phản ánh một phần thế giới thực và được nhiều người/ứng dụng cùng khai thác."
+          },
+          {
+            "term": "Hệ cơ sở dữ liệu (Database System)",
+            "desc": "Hệ thống gồm 4 thành phần cơ bản: Dữ liệu (Data), Phần cứng (Hardware), Phần mềm (DBMS & ứng dụng) và Người sử dụng (Users)."
+          }
+        ],
+        "keyPoints": [
+          "Khắc phục nhược điểm của hệ thống tệp truyền thống: dư thừa dữ liệu (redundancy), không nhất quán (inconsistency), khó chia sẻ, thiếu an toàn và phụ thuộc giữa chương trình với dữ liệu.",
+          "Dữ liệu tác nghiệp được tổ chức tập trung, thống nhất và chia sẻ đồng thời cho nhiều bài toán ứng dụng khác nhau."
+        ]
+      },
+      {
+        "id": "ch1-s2",
+        "title": "1.3 – 1.4. Kiến trúc 3 mức & Mục tiêu của hệ CSDL",
+        "pageRange": "Trang PDF 6–10",
+        "startPage": 6,
+        "definitions": [
+          {
+            "term": "Mức ngoài (External Level / View Level)",
+            "desc": "Góc nhìn riêng của từng nhóm người dùng hoặc ứng dụng (khung nhìn – View), che giấu phần dữ liệu không liên quan."
+          },
+          {
+            "term": "Mức quan niệm (Conceptual Level)",
+            "desc": "Mô tả cấu trúc logic tổng thể của toàn bộ CSDL (thực thể, thuộc tính, mối quan hệ, ràng buộc toàn vẹn), độc lập với cách lưu trữ vật lý."
+          },
+          {
+            "term": "Mức trong (Internal Level / Physical Level)",
+            "desc": "Mô tả cách tổ chức lưu trữ vật lý thực tế của dữ liệu trên thiết bị nhớ (tệp, chỉ mục, cấu trúc bản ghi, con trỏ)."
+          },
+          {
+            "term": "Tính độc lập dữ liệu (Data Independence)",
+            "desc": "Khả năng thay đổi lược đồ ở một mức mà không làm ảnh hưởng đến lược đồ ở mức cao hơn (gồm độc lập dữ liệu vật lý và độc lập dữ liệu logic)."
+          }
+        ],
+        "keyPoints": [
+          "Độc lập dữ liệu vật lý: thay đổi tổ chức lưu trữ mức trong không ảnh hưởng tới lược đồ quan niệm.",
+          "Độc lập dữ liệu logic: thay đổi lược đồ quan niệm không làm hỏng các khung nhìn ngoài và chương trình ứng dụng.",
+          "Mục tiêu hệ CSDL: giảm dư thừa, bảo đảm nhất quán, chia sẻ dữ liệu, thực thi chuẩn hóa, bảo mật, toàn vẹn và độc lập dữ liệu."
+        ]
+      },
+      {
+        "id": "ch1-s3",
+        "title": "1.5 – 1.7. DBMS, DBA, Ràng buộc & Mô hình truy xuất Client/Server",
+        "pageRange": "Trang PDF 11–18",
+        "startPage": 11,
+        "definitions": [
+          {
+            "term": "Hệ quản trị CSDL (DBMS)",
+            "desc": "Phần mềm cho phép định nghĩa, tạo lập, cập nhật, truy xuất và quản trị CSDL an toàn, hiệu quả (VD: Oracle, SQL Server, MySQL, DB2, Access)."
+          },
+          {
+            "term": "Người quản trị CSDL (DBA)",
+            "desc": "Người chịu trách nhiệm thiết kế lược đồ, phân quyền truy cập, sao lưu/phục hồi, giám sát hiệu năng và bảo đảm an toàn toàn vẹn CSDL."
+          }
+        ],
+        "keyPoints": [
+          "Ràng buộc dữ liệu: các quy tắc bảo đảm tính đúng đắn, nhất quán của dữ liệu trong mọi thao tác cập nhật.",
+          "Kiến trúc Client/Server 2 lớp và nhiều lớp (3-tier: Presentation – Application/Business Logic – Database Server) phục vụ ứng dụng doanh nghiệp và Web động."
+        ]
+      }
+    ],
+    "mustRemember": [
+      "Kiến trúc ANSI/SPARC gồm 3 mức: Mức ngoài (khung nhìn) – Mức quan niệm (logic toàn cục) – Mức trong (lưu trữ vật lý).",
+      "Tính độc lập dữ liệu là ưu điểm quan trọng bậc nhất của hệ CSDL so với hệ thống quản lý tệp truyền thống.",
+      "DBMS đóng vai trò trung gian giữa người dùng/ứng dụng với dữ liệu lưu trữ vật lý."
+    ],
+    "comparisons": [
+      {
+        "title": "So sánh 3 mức kiến trúc CSDL (ANSI/SPARC)",
+        "headers": ["Mức kiến trúc", "Đối tượng sử dụng", "Nội dung mô tả", "Tính độc lập liên quan"],
+        "rows": [
+          ["Mức ngoài (External)", "Người dùng cuối, lập trình viên", "Các khung nhìn (View) con phù hợp từng bài toán", "Được bảo vệ bởi độc lập logic"],
+          ["Mức quan niệm (Conceptual)", "Nhà thiết kế CSDL, DBA", "Toàn bộ thực thể, thuộc tính, quan hệ, ràng buộc logic", "Được bảo vệ bởi độc lập vật lý"],
+          ["Mức trong (Internal)", "Hệ quản trị CSDL (DBMS)", "Cấu trúc lưu trữ tệp, chỉ mục (Index), nén, mã hóa", "Tầng thấp nhất trên đĩa"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "code": "Chương 2",
+    "title": "Các mô hình cơ sở dữ liệu",
+    "shortTitle": "Các mô hình CSDL & ER",
+    "pdfFile": "Giáo trình.pdf",
+    "pdfUrl": "/pdfs/giao-trinh-csdl.pdf",
+    "startPage": 21,
+    "endPage": 43,
+    "summary": "Trình bày các mô hình dữ liệu kinh điển (phân cấp, mạng), cách tiếp cận mô hình CSDL quan hệ và đặc biệt là Mô hình Thực thể – Quan hệ (ER / ERD) cùng quy tắc chuyển đổi từ sơ đồ ER sang lược đồ quan hệ.",
+    "sections": [
+      {
+        "id": "ch2-s1",
+        "title": "2.1 – 2.4. Mô hình dữ liệu phân cấp & Mô hình mạng",
+        "pageRange": "Trang PDF 21–27",
+        "startPage": 21,
+        "definitions": [
+          {
+            "term": "Mô hình dữ liệu (Data Model)",
+            "desc": "Tập hợp các khái niệm dùng để mô tả cấu trúc dữ liệu, các phép toán trên dữ liệu và các ràng buộc toàn vẹn."
+          },
+          {
+            "term": "Mô hình phân cấp (Hierarchical Data Model)",
+            "desc": "Biểu diễn dữ liệu theo cấu trúc cây (Tree); mỗi nút con chỉ có tối đa một nút cha (quan hệ 1:N)."
+          },
+          {
+            "term": "Mô hình mạng (Network Data Model)",
+            "desc": "Biểu diễn dữ liệu theo đồ thị có hướng (Graph); một bản ghi con (member) có thể thuộc nhiều bản ghi cha (owner), hỗ trợ quan hệ N:M."
+          }
+        ],
+        "keyPoints": [
+          "Mô hình phân cấp và mạng đều dựa trên liên kết con trỏ vật lý, truy xuất điều hướng (navigational), khó thay đổi cấu trúc.",
+          "Mô hình phân cấp không biểu diễn trực tiếp quan hệ N:M mà phải dùng bản ghi ảo hoặc lặp dữ liệu."
+        ]
+      },
+      {
+        "id": "ch2-s2",
+        "title": "2.5. Cách tiếp cận mô hình CSDL quan hệ",
+        "pageRange": "Trang PDF 27–30",
+        "startPage": 27,
+        "definitions": [
+          {
+            "term": "Mô hình quan hệ (Relational Data Model)",
+            "desc": "Do E.F. Codd đề xuất (1970), dựa trên lý thuyết tập hợp; dữ liệu được tổ chức thành các bảng hai chiều (quan hệ – Relation)."
+          }
+        ],
+        "keyPoints": [
+          "Ưu điểm: cơ sở toán học chặt chẽ, đơn giản trực quan dạng bảng, tính độc lập dữ liệu cao, hỗ trợ ngôn ngữ truy vấn phi thủ tục (SQL)."
+        ]
+      },
+      {
+        "id": "ch2-s3",
+        "title": "2.6. Mô hình Thực thể – Quan hệ (ER / ERD) & Chuyển đổi sang quan hệ",
+        "pageRange": "Trang PDF 30–39",
+        "startPage": 30,
+        "definitions": [
+          {
+            "term": "Thực thể (Entity) & Tập thực thể",
+            "desc": "Đối tượng cụ thể hoặc trừu tượng trong thế giới thực cần quản lý; biểu diễn bằng hình chữ nhật trong ERD."
+          },
+          {
+            "term": "Thuộc tính (Attribute)",
+            "desc": "Đặc trưng mô tả thực thể (đơn trị, đa trị, phức hợp, suy diễn, khóa); biểu diễn bằng hình elip."
+          },
+          {
+            "term": "Mối quan hệ (Relationship) & Độ kết nối",
+            "desc": "Sự liên kết giữa các thực thể (hình thoi), có các bậc (1 ngôi, 2 ngôi, 3 ngôi) và bản số / độ kết nối: 1:1, 1:N, N:M."
+          },
+          {
+            "term": "Phân cấp ISA & Thực thể yếu (Weak Entity)",
+            "desc": "ISA biểu diễn kế thừa (lớp cha – lớp con). Thực thể yếu không đủ thuộc tính khóa riêng, phải phụ thuộc vào thực thể chủ."
+          }
+        ],
+        "keyPoints": [
+          "Chuyển đổi ER → Quan hệ: Mỗi tập thực thể mạnh → 1 quan hệ.",
+          "Mối quan hệ 1:N (không có thuộc tính riêng) → đưa khóa chính bên '1' làm khóa ngoại sang bên 'N' (tổng cộng 2 quan hệ).",
+          "Mối quan hệ N:M → tách thành 1 quan hệ mới chứa khóa chính của cả 2 thực thể và thuộc tính riêng của mối quan hệ (tổng cộng 3 quan hệ).",
+          "Thuộc tính đa trị → tách thành 1 quan hệ riêng gồm khóa của thực thể và thuộc tính đa trị đó."
+        ]
+      }
+    ],
+    "mustRemember": [
+      "Ba loại bản số (độ kết nối) của mối quan hệ hai ngôi là: 1:1, 1:N và N:M.",
+      "Chuyển đổi ER sang quan hệ: 1:N tạo 2 quan hệ (khóa bên 1 sang bên N); N:M luôn tạo thêm quan hệ trung gian (3 quan hệ).",
+      "Trong ERD chuẩn Chen: Hình chữ nhật = Thực thể, Hình elip = Thuộc tính, Hình thoi = Mối kết hợp, Gạch chân = Thuộc tính khóa."
+    ],
+    "comparisons": [
+      {
+        "title": "So sánh 3 mô hình CSDL truyền thống",
+        "headers": ["Tiêu chí", "Mô hình phân cấp", "Mô hình mạng", "Mô hình quan hệ"],
+        "rows": [
+          ["Cấu trúc dữ liệu", "Cây (Tree)", "Đồ thị có hướng (Graph)", "Bảng 2 chiều (Relation)"],
+          ["Biểu diễn quan hệ N:M", "Không trực tiếp", "Trực tiếp (qua tập chủ – thành viên)", "Trực tiếp (bảng trung gian)"],
+          ["Tính độc lập dữ liệu", "Thấp", "Thấp", "Cao"],
+          ["Ngôn ngữ truy vấn", "Thủ tục / điều hướng", "Thủ tục / điều hướng", "Phi thủ tục (Đại số QH, SQL)"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "code": "Chương 3",
+    "title": "Cơ sở dữ liệu quan hệ",
+    "shortTitle": "CSDL quan hệ, FD & Khóa",
+    "pdfFile": "Giáo trình.pdf",
+    "pdfUrl": "/pdfs/giao-trinh-csdl.pdf",
+    "startPage": 44,
+    "endPage": 77,
+    "summary": "Cơ sở toán học của mô hình quan hệ: định nghĩa quan hệ, phụ thuộc hàm (FD), hệ tiên đề Armstrong, thuật toán tính bao đóng tập thuộc tính, phủ tối tiểu (minimal cover), siêu khóa, khóa ứng viên, khóa chính và thuật toán tìm tất cả các khóa.",
+    "sections": [
+      {
+        "id": "ch3-s1",
+        "title": "3.1. Quan hệ & Các khái niệm cơ bản",
+        "pageRange": "Trang PDF 44–45",
+        "startPage": 44,
+        "definitions": [
+          {
+            "term": "Quan hệ (Relation)",
+            "desc": "Tập con hữu hạn của tích Descartes D1 × D2 × ... × Dn. Gồm n thuộc tính (cột, gọi là bậc/degree) và m bộ (hàng/tuple, gọi là lực lượng/cardinality)."
+          },
+          {
+            "term": "Bộ (Tuple) & Miền giá trị (Domain)",
+            "desc": "Bộ là một dòng dữ liệu trong bảng (không trùng lặp giữa các bộ trong cùng một quan hệ chuẩn). Miền giá trị là tập các giá trị nguyên tố hợp lệ của một thuộc tính."
+          }
+        ],
+        "keyPoints": [
+          "Thứ tự các bộ và thứ tự các thuộc tính trong quan hệ lý thuyết là không quan trọng.",
+          "Mỗi ô giao giữa hàng và cột chỉ chứa giá trị đơn (nguyên tố – atomic)."
+        ]
+      },
+      {
+        "id": "ch3-s2",
+        "title": "3.2 – 3.3. Phụ thuộc hàm (FD) & Hệ tiên đề Armstrong",
+        "pageRange": "Trang PDF 46–49",
+        "startPage": 46,
+        "definitions": [
+          {
+            "term": "Phụ thuộc hàm (Functional Dependency – X → Y)",
+            "desc": "Với mọi cặp bộ t1, t2 của quan hệ r, nếu t1[X] = t2[X] thì t1[Y] = t2[Y]. X gọi là vế trái (định thuộc – Determinant), Y là vế phải."
+          },
+          {
+            "term": "Hệ tiên đề Armstrong",
+            "desc": "3 tiên đề đầy đủ và đúng đắn: (1) Phản xạ: Y ⊆ X ⇒ X → Y (FD tầm thường); (2) Tăng trưởng: X → Y ⇒ XZ → YZ; (3) Bắc cầu: X → Y và Y → Z ⇒ X → Z."
+          }
+        ],
+        "keyPoints": [
+          "Các quy tắc suy dẫn hệ quả: Hợp (X→Y, X→Z ⇒ X→YZ), Tách (X→YZ ⇒ X→Y, X→Z), Bắc cầu giả (X→Y, WY→Z ⇒ WX→Z).",
+          "Phụ thuộc hàm đầy đủ: X → Y đầy đủ nếu không tồn tại tập con thực sự X' ⊂ X sao cho X' → Y."
+        ]
+      },
+      {
+        "id": "ch3-s3",
+        "title": "3.4 – 3.5. Bao đóng thuộc tính (X+) & Phủ tối tiểu",
+        "pageRange": "Trang PDF 50–59",
+        "startPage": 50,
+        "definitions": [
+          {
+            "term": "Bao đóng tập thuộc tính (X+)",
+            "desc": "Tập tất cả các thuộc tính A của lược đồ U sao cho X → A được suy dẫn từ tập phụ thuộc hàm F (tức X → A ∈ F+)."
+          },
+          {
+            "term": "Phủ tối tiểu (Minimal / Canonical Cover)",
+            "desc": "Tập F tương đương thỏa 3 điều kiện: (1) Vế phải mỗi FD chỉ có 1 thuộc tính; (2) Không có thuộc tính dư thừa ở vế trái; (3) Không có FD dư thừa trong F."
+          }
+        ],
+        "keyPoints": [
+          "Thuật toán tính X+: Khởi tạo X(0) = X; lặp bổ sung Y vào X(i) nếu có (W → Y) ∈ F mà W ⊆ X(i) cho đến khi không thêm được thuộc tính nào nữa.",
+          "Kiểm tra X → Y ∈ F+ bằng cách tính X+ rồi kiểm tra Y ⊆ X+."
+        ]
+      },
+      {
+        "id": "ch3-s4",
+        "title": "3.6 – 3.8. Siêu khóa, Khóa ứng viên, Khóa chính & Thuật toán tìm khóa",
+        "pageRange": "Trang PDF 59–68",
+        "startPage": 59,
+        "definitions": [
+          {
+            "term": "Siêu khóa (Superkey)",
+            "desc": "Tập thuộc tính K ⊆ U sao cho K+ = U (xác định duy nhất mọi bộ trong quan hệ)."
+          },
+          {
+            "term": "Khóa / Khóa ứng viên (Candidate Key)",
+            "desc": "Siêu khóa tối tiểu: K+ = U và không tồn tại tập con thực sự K' ⊂ K sao cho (K')+ = U."
+          },
+          {
+            "term": "Thuộc tính khóa (Prime Attribute)",
+            "desc": "Thuộc tính có mặt trong ít nhất một khóa ứng viên của lược đồ quan hệ."
+          }
+        ],
+        "keyPoints": [
+          "Thuật toán tìm tất cả khóa: Xác định tập nguồn TN = U \\ VP (thuộc tính không xuất hiện ở vế phải nào → bắt buộc có trong mọi khóa) và tập trung gian TG = VT ∩ VP.",
+          "Nếu TN+ = U thì TN là khóa duy nhất. Ngược lại, ghép TN với các tập con Xi của TG để kiểm tra (TN ∪ Xi)+ = U và loại bỏ siêu khóa không tối tiểu.",
+          "Nếu lược đồ có n thuộc tính và 1 khóa duy nhất gồm k thuộc tính thì tổng số siêu khóa là 2^(n - k)."
+        ]
+      }
+    ],
+    "mustRemember": [
+      "3 tiên đề Armstrong: Phản xạ, Tăng trưởng, Bắc cầu (đúng đắn và đầy đủ).",
+      "X → Y được suy dẫn từ F khi và chỉ khi Y ⊆ X+.",
+      "Khóa ứng viên là siêu khóa tối tiểu (bỏ bất kỳ thuộc tính nào khỏi khóa thì bao đóng không còn bằng U).",
+      "Mọi thuộc tính không xuất hiện ở vế phải của bất kỳ FD nào đều bắt buộc phải nằm trong mọi khóa ứng viên."
+    ],
+    "comparisons": [
+      {
+        "title": "Phân biệt các loại khóa trong CSDL quan hệ",
+        "headers": ["Loại khóa", "Định nghĩa ngắn gọn", "Đặc điểm nổi bật"],
+        "rows": [
+          ["Siêu khóa (Superkey)", "K+ = U", "Có thể chứa thuộc tính dư thừa"],
+          ["Khóa ứng viên (Candidate Key)", "Siêu khóa tối tiểu", "Một bảng có thể có 1 hoặc nhiều khóa ứng viên"],
+          ["Khóa chính (Primary Key)", "1 khóa ứng viên được chọn", "Duy nhất (UNIQUE) và không nhận giá trị NULL"],
+          ["Khóa ngoại (Foreign Key)", "Thuộc tính tham chiếu khóa chính bảng khác", "Bảo đảm toàn vẹn tham chiếu, có thể NULL hoặc trùng"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "code": "Chương 4",
+    "title": "Kỹ thuật thiết kế các hệ cơ sở dữ liệu quan hệ",
+    "shortTitle": "Chuẩn hóa & Thiết kế CSDL",
+    "pdfFile": "Giáo trình.pdf",
+    "pdfUrl": "/pdfs/giao-trinh-csdl.pdf",
+    "startPage": 78,
+    "endPage": 99,
+    "summary": "Nguyên lý thiết kế lược đồ quan hệ tốt: phép tách kết nối không tổn thất thông tin (Lossless Join), bảo toàn phụ thuộc hàm, các dạng chuẩn 1NF, 2NF, 3NF, Boyce-Codd (BCNF) và thuật toán tách về 3NF/BCNF.",
+    "sections": [
+      {
+        "id": "ch4-s1",
+        "title": "4.1 – 4.3. Phép tách không tổn thất thông tin (Lossless Join)",
+        "pageRange": "Trang PDF 78–83",
+        "startPage": 78,
+        "definitions": [
+          {
+            "term": "Phép tách không tổn thất thông tin",
+            "desc": "Phép tách lược đồ R thành {R1, R2, ..., Rk} sao cho khi kết nối tự nhiên lại ta thu được đúng quan hệ R ban đầu (không sinh thêm bộ giả – spurious tuples)."
+          }
+        ],
+        "keyPoints": [
+          "Điều kiện đủ cho phép tách nhị phân R thành (R1, R2) không tổn thất: (R1 ∩ R2) → (R1 \\ R2) hoặc (R1 ∩ R2) → (R2 \\ R1) thuộc F+ (tức phần giao là siêu khóa của R1 hoặc R2).",
+          "Thuật toán bảng (Chase) kiểm tra tách k quan hệ: lập bảng a_j và b_ij, áp dụng các FD cho đến khi xuất hiện một hàng toàn ký hiệu 'a'."
+        ]
+      },
+      {
+        "id": "ch4-s2",
+        "title": "4.4 – 4.5. Các dạng chuẩn 1NF, 2NF, 3NF và BCNF",
+        "pageRange": "Trang PDF 83–90",
+        "startPage": 83,
+        "definitions": [
+          {
+            "term": "Dạng chuẩn 1 (1NF)",
+            "desc": "Mọi thuộc tính của quan hệ đều có miền giá trị nguyên tố (không chứa thuộc tính đa trị hay lồng ghép)."
+          },
+          {
+            "term": "Dạng chuẩn 2 (2NF)",
+            "desc": "Đạt 1NF và mọi thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào mọi khóa ứng viên (không có phụ thuộc bộ phận vào một phần của khóa)."
+          },
+          {
+            "term": "Dạng chuẩn 3 (3NF)",
+            "desc": "Đạt 2NF và không có thuộc tính không khóa nào phụ thuộc bắc cầu vào khóa. Tương đương: với mọi FD không tầm thường X → A, hoặc X là siêu khóa, hoặc A là thuộc tính khóa."
+          },
+          {
+            "term": "Dạng chuẩn Boyce-Codd (BCNF)",
+            "desc": "Với mọi phụ thuộc hàm không tầm thường X → A ∈ F+, X bắt buộc phải là siêu khóa (mọi định thuộc đều là siêu khóa)."
+          }
+        ],
+        "keyPoints": [
+          "Mục tiêu chuẩn hóa: loại bỏ dư thừa dữ liệu và 3 loại dị thường cập nhật (dị thường thêm – insertion, dị thường sửa – update, dị thường xóa – deletion).",
+          "Quan hệ bao hàm: BCNF ⊂ 3NF ⊂ 2NF ⊂ 1NF.",
+          "Nếu khóa ứng viên chỉ gồm 1 thuộc tính đơn thì 1NF tự động đạt 2NF."
+        ]
+      },
+      {
+        "id": "ch4-s3",
+        "title": "4.6. Thuật toán tách về 3NF và BCNF",
+        "pageRange": "Trang PDF 90–93",
+        "startPage": 90,
+        "definitions": [
+          {
+            "term": "Bảo toàn phụ thuộc hàm (Dependency Preservation)",
+            "desc": "Hợp các hình chiếu phụ thuộc hàm trên các lược đồ con (F1 ∪ F2 ∪ ... ∪ Fk)+ bằng F+."
+          }
+        ],
+        "keyPoints": [
+          "Luôn tồn tại phép tách về 3NF vừa không tổn thất thông tin vừa bảo toàn phụ thuộc hàm (thuật toán tổng hợp từ phủ tối tiểu + thêm 1 lược đồ chứa khóa nếu cần).",
+          "Tách về BCNF luôn đảm bảo không tổn thất thông tin, nhưng KHÔNG phải lúc nào cũng bảo toàn được tất cả phụ thuộc hàm."
+        ]
+      }
+    ],
+    "mustRemember": [
+      "Kiểm tra nhanh dạng chuẩn: 2NF cấm phụ thuộc bộ phận của thuộc tính không khóa; 3NF cấm phụ thuộc bắc cầu của thuộc tính không khóa; BCNF yêu cầu MỌI vế trái của FD không tầm thường đều là siêu khóa.",
+      "Tách về 3NF: luôn đạt cả Lossless Join + Dependency Preservation. Tách về BCNF: luôn Lossless Join, có thể mất Dependency Preservation.",
+      "Phản chuẩn hóa (Denormalization) đôi khi được dùng có chủ đích để giảm số phép JOIN, tăng tốc độ truy vấn đọc."
+    ],
+    "comparisons": [
+      {
+        "title": "So sánh điều kiện các dạng chuẩn 1NF – 2NF – 3NF – BCNF",
+        "headers": ["Dạng chuẩn", "Điều kiện cốt lõi", "Loại bỏ vấn đề gì?"],
+        "rows": [
+          ["1NF", "Mọi giá trị thuộc tính là nguyên tố (đơn trị)", "Thuộc tính đa trị, nhóm lặp"],
+          ["2NF", "1NF + Không có thuộc tính không khóa phụ thuộc bộ phận vào khóa", "Phụ thuộc bộ phận (Partial FD)"],
+          ["3NF", "Mọi FD không tầm thường X→A: X là siêu khóa HOẶC A là thuộc tính khóa", "Phụ thuộc bắc cầu (Transitive FD)"],
+          ["BCNF", "Mọi FD không tầm thường X→A: X PHẢI là siêu khóa", "Mọi phụ thuộc mà vế trái không phải siêu khóa"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "code": "Chương 5",
+    "title": "Các ngôn ngữ thao tác dữ liệu (Đại số quan hệ & SQL)",
+    "shortTitle": "Đại số quan hệ & SQL",
+    "pdfFile": "Giáo trình.pdf",
+    "pdfUrl": "/pdfs/giao-trinh-csdl.pdf",
+    "startPage": 122,
+    "endPage": 153,
+    "summary": "Ngôn ngữ định nghĩa dữ liệu (DDL), ngôn ngữ thao tác dữ liệu (DML), đầy đủ các phép toán Đại số quan hệ (chọn, chiếu, hợp, giao, hiệu, tích Descartes, kết nối JOIN, chia) và Ngôn ngữ truy vấn có cấu trúc SQL (SELECT, WHERE, GROUP BY, HAVING, truy vấn lồng, VIEW, Catalog).",
+    "sections": [
+      {
+        "id": "ch5-s1",
+        "title": "5.1 – 5.4. Các phép toán Đại số quan hệ (Relational Algebra)",
+        "pageRange": "Trang PDF 122–130",
+        "startPage": 122,
+        "definitions": [
+          {
+            "term": "Phép chọn (Selection – σ)",
+            "desc": "Lọc ra các bộ (hàng) thỏa mãn điều kiện P: σ_P(R). Kết quả có cùng tập thuộc tính với R."
+          },
+          {
+            "term": "Phép chiếu (Projection – π)",
+            "desc": "Trích ra một tập con các thuộc tính (cột) X của R: π_X(R), tự động loại bỏ các bộ trùng lặp trong mô hình tập hợp."
+          },
+          {
+            "term": "Phép hợp (∪), Giao (∩), Hiệu (−)",
+            "desc": "Các phép toán tập hợp yêu cầu hai quan hệ R và S phải khả hợp (cùng bậc và tương thích miền giá trị từng cột)."
+          },
+          {
+            "term": "Phép kết nối (JOIN – ⋈) & Phép chia (÷)",
+            "desc": "JOIN kết hợp bộ của R và S theo điều kiện (Theta-join, Equi-join, Natural join, Outer join). Phép chia R ÷ S trả lời truy vấn dạng 'với mọi' (all)."
+          }
+        ],
+        "keyPoints": [
+          "5 phép toán cơ bản của Đại số quan hệ: Hợp (∪), Hiệu (−), Tích Descartes (×), Chọn (σ), Chiếu (π).",
+          "Các phép toán bổ sung (biểu diễn được qua 5 phép cơ bản): Giao (R ∩ S = R − (R − S)), Kết nối (⋈), Chia (÷).",
+          "Tính chất giao hoán, kết hợp của ∪, ∩, ×, ⋈ là cơ sở cho tối ưu hóa truy vấn."
+        ]
+      },
+      {
+        "id": "ch5-s2",
+        "title": "5.6. Ngôn ngữ truy vấn có cấu trúc SQL",
+        "pageRange": "Trang PDF 137–148",
+        "startPage": 137,
+        "definitions": [
+          {
+            "term": "DDL (Data Definition Language)",
+            "desc": "Định nghĩa cấu trúc CSDL: CREATE TABLE, ALTER TABLE, DROP TABLE, CREATE VIEW, CREATE INDEX."
+          },
+          {
+            "term": "DML (Data Manipulation Language)",
+            "desc": "Truy vấn và cập nhật dữ liệu: SELECT, INSERT, UPDATE, DELETE."
+          },
+          {
+            "term": "Khung nhìn (VIEW)",
+            "desc": "Bảng ảo được định nghĩa bởi câu truy vấn SELECT; không lưu dữ liệu vật lý riêng (trừ Materialized View), giúp đơn giản hóa truy vấn và bảo mật."
+          }
+        ],
+        "keyPoints": [
+          "Thứ tự thực thi logic của SELECT: FROM → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY.",
+          "WHERE lọc từng dòng TRƯỚC khi gộp nhóm (không dùng hàm gộp SUM/AVG/COUNT trực tiếp trong WHERE); HAVING lọc trên NHÓM sau GROUP BY.",
+          "Các hàm gộp nhóm chuẩn SQL: COUNT, SUM, AVG, MIN, MAX (bỏ qua giá trị NULL, ngoại trừ COUNT(*)).",
+          "Toán tử mẫu LIKE ('%' khớp chuỗi bất kỳ, '_' khớp đúng 1 ký tự), BETWEEN ... AND ..., IN, EXISTS, ALL, ANY.",
+          "Phép kết ngoài (LEFT / RIGHT / FULL OUTER JOIN) giữ lại các bộ không khớp và điền NULL vào các cột thiếu."
+        ]
+      }
+    ],
+    "mustRemember": [
+      "Không được dùng hàm gộp (AVG, COUNT, SUM, MIN, MAX) trực tiếp trong mệnh đề WHERE — phải dùng truy vấn con hoặc mệnh đề HAVING.",
+      "DROP TABLE xóa cả cấu trúc lẫn dữ liệu bảng; DELETE FROM chỉ xóa các dòng dữ liệu (có thể kèm WHERE).",
+      "Trong logic 3 giá trị của SQL (TRUE, FALSE, UNKNOWN/NULL): FALSE AND NULL = FALSE; TRUE OR NULL = TRUE; so sánh với NULL phải dùng IS NULL / IS NOT NULL."
+    ],
+    "comparisons": [
+      {
+        "title": "Phân biệt WHERE và HAVING trong SQL",
+        "headers": ["Tiêu chí", "Mệnh đề WHERE", "Mệnh đề HAVING"],
+        "rows": [
+          ["Thời điểm lọc", "Trước khi GROUP BY", "Sau khi GROUP BY"],
+          ["Đối tượng lọc", "Từng bản ghi (hàng đơn lẻ)", "Từng nhóm dữ liệu (Group)"],
+          ["Dùng hàm gộp (SUM, COUNT, AVG...)", "Không trực tiếp (chỉ qua subquery)", "Được phép trực tiếp"],
+          ["Đi kèm với", "SELECT, UPDATE, DELETE", "Chỉ dùng trong SELECT (thường cùng GROUP BY)"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "code": "Chương 6",
+    "title": "Tối ưu hóa câu hỏi truy vấn",
+    "shortTitle": "Tối ưu hóa truy vấn",
+    "pdfFile": "Giáo trình.pdf",
+    "pdfUrl": "/pdfs/giao-trinh-csdl.pdf",
+    "startPage": 186,
+    "endPage": 202,
+    "summary": "Tổng quan về tối ưu hóa truy vấn trong DBMS, ước lượng chi phí trên cây đại số quan hệ, các nguyên tắc biến đổi tương đương biểu thức đại số quan hệ (đẩy phép chọn/chiếu xuống sớm) và tối ưu hóa bằng khung nhìn cụ thể hóa (Materialized Views).",
+    "sections": [
+      {
+        "id": "ch6-s1",
+        "title": "6.1 – 6.4. Tổng quan, Cây đại số quan hệ & Nguyên tắc tối ưu hóa",
+        "pageRange": "Trang PDF 186–189",
+        "startPage": 186,
+        "definitions": [
+          {
+            "term": "Tối ưu hóa câu hỏi (Query Optimization)",
+            "desc": "Quá trình tìm kế hoạch thực thi (biểu thức đại số tương đương và chiến lược truy xuất) có chi phí thời gian và bộ nhớ trung gian nhỏ nhất."
+          },
+          {
+            "term": "Cây đại số quan hệ (Query Tree)",
+            "desc": "Cấu trúc cây biểu diễn biểu thức truy vấn: nút lá là các quan hệ cơ sở, nút trong là các phép toán đại số quan hệ."
+          }
+        ],
+        "keyPoints": [
+          "Nguyên tắc vàng 1: Thực hiện phép CHỌN (σ) càng sớm càng tốt (đẩy xuống gần nút lá) để giảm số dòng của kết quả trung gian.",
+          "Nguyên tắc vàng 2: Thực hiện phép CHIẾU (π) càng sớm càng tốt để giảm số cột của kết quả trung gian.",
+          "Nguyên tắc vàng 3: Kết hợp phép chọn + tích Descartes thành phép kết nối (JOIN); ưu tiên thực hiện trước các phép JOIN tạo ra quan hệ trung gian nhỏ nhất."
+        ]
+      },
+      {
+        "id": "ch6-s2",
+        "title": "6.5 – 6.7. Biến đổi biểu thức & Khung nhìn cụ thể hóa (Materialized Views)",
+        "pageRange": "Trang PDF 189–199",
+        "startPage": 189,
+        "definitions": [
+          {
+            "term": "Khung nhìn cụ thể hóa (Materialized View)",
+            "desc": "Khung nhìn mà kết quả truy vấn được tính toán trước và lưu trữ vật lý trên đĩa, giúp tăng tốc đáng kể các truy vấn phức tạp (đánh đổi bằng chi phí duy trì cập nhật)."
+          },
+          {
+            "term": "Chỉ mục (Index)",
+            "desc": "Cấu trúc dữ liệu phụ trợ (như B-Tree, B+ Tree, Hash) giúp định vị bản ghi nhanh mà không cần quét toàn bộ bảng (full table scan); có thể tạo trên một hoặc nhiều thuộc tính."
+          }
+        ],
+        "keyPoints": [
+          "Luật tách phép chọn: σ_(P1 ∧ P2)(R) ≡ σ_P1(σ_P2(R)).",
+          "Luật giao hoán chọn và kết nối: nếu điều kiện P chỉ liên quan đến thuộc tính của R thì σ_P(R ⋈ S) ≡ σ_P(R) ⋈ S.",
+          "Luật lũy đẳng phép chiếu: π_L1(π_L2(R)) ≡ π_L1(R) nếu L1 ⊆ L2."
+        ]
+      }
+    ],
+    "mustRemember": [
+      "Mục tiêu chính của tối ưu hóa đại số: giảm tối đa kích thước các quan hệ trung gian (cả số dòng qua σ và số cột qua π) trước khi thực hiện tích Descartes hoặc JOIN.",
+      "Phép tích Descartes (×) sau đó mới lọc bằng σ luôn tốn kém hơn nhiều so với đẩy σ xuống trước rồi dùng phép kết nối (⋈).",
+      "Materialized View lưu trữ kết quả vật lý giúp tăng tốc đọc, khác với View thông thường chỉ lưu định nghĩa câu truy vấn."
+    ],
+    "comparisons": [
+      {
+        "title": "So sánh View thông thường và Materialized View",
+        "headers": ["Tiêu chí", "View thông thường (Virtual View)", "Materialized View (Khung nhìn cụ thể hóa)"],
+        "rows": [
+          ["Lưu trữ vật lý", "Không lưu dữ liệu, chỉ lưu câu lệnh SELECT", "Lưu trực tiếp bảng kết quả trên đĩa"],
+          ["Tốc độ truy vấn phức tạp", "Phải tính toán lại mỗi lần truy vấn", "Rất nhanh (đọc trực tiếp kết quả đã tính)"],
+          ["Tính cập nhật dữ liệu", "Luôn phản ánh dữ liệu mới nhất tức thì", "Cần cơ chế làm mới (Refresh) khi bảng gốc đổi"]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "code": "Chương 7",
+    "title": "An toàn dữ liệu và tính toàn vẹn dữ liệu",
+    "shortTitle": "An toàn & Toàn vẹn CSDL",
+    "pdfFile": "Giáo trình.pdf",
+    "pdfUrl": "/pdfs/giao-trinh-csdl.pdf",
+    "startPage": 203,
+    "endPage": 216,
+    "summary": "Tính toàn vẹn dữ liệu (ràng buộc miền, thực thể, tham chiếu), bảo vệ an toàn và kiểm soát quyền truy nhập CSDL (các mức độ an toàn, nhận diện người dùng, khung nhìn bảo vệ, dấu vết kiểm toán), bảo mật trong SQL (GRANT / REVOKE) và giao dịch ACID.",
+    "sections": [
+      {
+        "id": "ch7-s1",
+        "title": "7.1 – 7.2. Tính toàn vẹn dữ liệu & Các ràng buộc toàn vẹn",
+        "pageRange": "Trang PDF 203–205",
+        "startPage": 203,
+        "definitions": [
+          {
+            "term": "Toàn vẹn dữ liệu (Data Integrity)",
+            "desc": "Đảm bảo dữ liệu trong CSDL luôn chính xác, nhất quán và phản ánh đúng hiện thực khách quan tại mọi thời điểm, chống lại sai sót và phá hoại không chủ định."
+          },
+          {
+            "term": "Toàn vẹn thực thể (Entity Integrity)",
+            "desc": "Giá trị của khóa chính (Primary Key) không được nhận giá trị NULL và phải duy nhất giữa các bộ."
+          },
+          {
+            "term": "Toàn vẹn tham chiếu (Referential Integrity)",
+            "desc": "Giá trị khóa ngoại (Foreign Key) của một bộ phải khớp với một giá trị khóa chính đang tồn tại ở quan hệ được tham chiếu, hoặc là NULL."
+          }
+        ],
+        "keyPoints": [
+          "Ràng buộc toàn vẹn được kiểm tra tự động bởi DBMS mỗi khi thực hiện thao tác thêm (INSERT), sửa (UPDATE), xóa (DELETE).",
+          "Các loại ràng buộc trong SQL: NOT NULL, UNIQUE, PRIMARY KEY, FOREIGN KEY, CHECK, ASSERTION và TRIGGER."
+        ]
+      },
+      {
+        "id": "ch7-s2",
+        "title": "7.3 – 7.4. An toàn CSDL, Phân quyền & Bảo mật trong SQL (DCL)",
+        "pageRange": "Trang PDF 205–214",
+        "startPage": 205,
+        "definitions": [
+          {
+            "term": "An toàn / Bảo mật CSDL (Database Security)",
+            "desc": "Ngăn chặn người dùng không có thẩm quyền truy cập, tiết lộ, sửa đổi hoặc phá hủy dữ liệu trái phép."
+          },
+          {
+            "term": "Lệnh GRANT & REVOKE (DCL)",
+            "desc": "GRANT cấp các đặc quyền (SELECT, INSERT, UPDATE, DELETE, REFERENCES...) cho người dùng/vai trò (có thể kèm WITH GRANT OPTION); REVOKE thu hồi quyền đã cấp."
+          },
+          {
+            "term": "Tính chất giao dịch ACID",
+            "desc": "4 tính chất đảm bảo độ tin cậy của giao dịch: Atomicity (Nguyên tử), Consistency (Nhất quán), Isolation (Cô lập), Durability (Bền vững)."
+          }
+        ],
+        "keyPoints": [
+          "Các mức độ bảo vệ an toàn CSDL: Mức vật lý, mức hệ điều hành, mức mạng, mức hệ quản trị CSDL và nhận diện người sử dụng (mật khẩu, kiểm tra dấu vết / audit trail).",
+          "Khung nhìn (View) là cơ chế bảo vệ mạnh mẽ cho phép giới hạn người dùng chỉ nhìn thấy đúng các hàng/cột được phép.",
+          "Khi thu hồi quyền bằng REVOKE ... CASCADE, các quyền được người đó cấp tiếp (qua WITH GRANT OPTION) cũng bị thu hồi theo."
+        ]
+      }
+    ],
+    "mustRemember": [
+      "Phân biệt: Toàn vẹn (Integrity) bảo vệ tính đúng đắn/nhất quán trước lỗi vô ý; An toàn/Bảo mật (Security) ngăn truy cập trái phép có chủ đích.",
+      "Toàn vẹn thực thể: Khóa chính KHÔNG ĐƯỢC NULL. Toàn vẹn tham chiếu: Khóa ngoại phải tồn tại bên bảng cha (hoặc NULL).",
+      "4 tính chất giao dịch ACID: Atomicity (tất cả hoặc không gì cả), Consistency (chuyển từ trạng thái hợp lệ sang hợp lệ), Isolation (cô lập giao dịch đồng thời), Durability (bền vững sau COMMIT)."
+    ],
+    "comparisons": [
+      {
+        "title": "Phân biệt 4 tính chất ACID của giao dịch (Transaction)",
+        "headers": ["Tính chất", "Tên tiếng Việt", "Ý nghĩa cốt lõi"],
+        "rows": [
+          ["Atomicity (A)", "Tính nguyên tử", "Giao dịch hoặc thực hiện trọn vẹn (COMMIT), hoặc hủy bỏ hoàn toàn (ROLLBACK)"],
+          ["Consistency (C)", "Tính nhất quán", "Mọi hàng và giá trị đều thỏa mãn tất cả ràng buộc toàn vẹn ngay sau khi giao dịch kết thúc"],
+          ["Isolation (I)", "Tính cô lập", "Các giao dịch chạy đồng thời không nhìn thấy trạng thái trung gian chưa hoàn tất của nhau"],
+          ["Durability (D)", "Tính bền vững", "Kết quả của giao dịch đã COMMIT được lưu vĩnh viễn, không mất kể cả khi hệ thống gặp sự cố"]
+        ]
+      }
+    ]
+  }
+]
